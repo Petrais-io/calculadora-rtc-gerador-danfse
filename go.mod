@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/carlos7ags/folio v0.10.1
 	github.com/labstack/echo-otel/v5 v5.0.0
-	github.com/labstack/echo/v5 v5.3.1
+	github.com/labstack/echo/v5 v5.4.1
 	github.com/swaggo/echo-swagger/v2 v2.0.1
 	github.com/swaggo/swag v1.16.6
 	go.opentelemetry.io/otel v1.46.0
